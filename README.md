@@ -6,6 +6,8 @@
 [![Tested](https://img.shields.io/badge/tested-macOS%2014.4-success.svg)](https://github.com/happydog-intj/openclaw-macos-always-on)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
+English | [简体中文](README.zh-CN.md)
+
 ## 🎯 Problem Solved
 
 By default, macOS suspends user processes when you lock your screen, causing your OpenClaw bot to stop responding to messages. This project provides a **tested and verified** solution using LaunchDaemon + caffeinate.
